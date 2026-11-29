@@ -17,3 +17,13 @@ class RunState(StrEnum):
 class Verdict(StrEnum):
     APPROVE = "approve"
     REJECT = "reject"
+
+
+class RetestVerdict(StrEnum):
+    SAME = "same"
+    DIFFERENT = "different"
+
+
+class RetestStatus(StrEnum):
+    ACTIVE = "active"
+    WITHDRAWN = "withdrawn"
